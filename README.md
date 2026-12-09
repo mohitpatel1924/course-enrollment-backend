@@ -413,8 +413,4 @@ B.Tech Information Technology
 
 Parul University
 
-Full Stack Web Development Intern
-
-MaMo TechnoLabs LLP
-
 GitHub: [mohitpatel1924](https://github.com/mohitpatel1924)
